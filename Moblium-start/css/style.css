@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    font-family: "bebas Neue", sans-serif;
+    background: #f3f3f3;
+}
+
+
+.header {
+    background: rgb(224, 224, 224);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position: sticky;
+    
+}
+
+.top-cinta {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 3px;
+
+}
+
+.logo {
+    color: black;
+    text-shadow: 3px 3px grey;
+    font-size: 30px;
+    font-family: "Bebas Neue" sans-serif;
+}
+
+.container-search {
+    position: relative;
+    width: 350px;
+}
+
+#input-search {
+    position: center;
+    height: 35px;
+    width: 100%;
+    border-radius: 20px;
+    border: 1px solid #ffffff;
+    padding: 8px 12px 8px 40px;
+    font-size: 14px;
+}
+
+.container-search .fa-search {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    color: gray;
+
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.menu a {
+    color: black;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: black;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background: white;
+    padding: 10px;
+    list-style: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.hero p, .hero h1 {
+    color: black;
+}
+
+.hero {
+    color: black;
+    background: rgb(255, 254, 251);
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    color: white;
+    border-radius: 100px;
+
+}
+
+.button {
+    background-color: blue;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+/* Aqui empieza la parte de las categorias */
+
+
+.container-categorias {
+    max-width: 1100px;
+    margin: auto 30px;
+    padding:  15px;
+   
+}
+
+
+#grid-galery {
+    display: grid;
+   
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 14px;
+    text-align: center;
+
+    article {
+        background-color: white;
+        position: relative;
+        
+    }
+    img {
+        object-fit: cover;
+        width: 100%;
+        height: auto;
+    }
+
+    h3 {
+        padding: 1rem;
+    }
+}
+
+/* Aqui empieza la parte de los productos mas vendidos */
+.container-productos h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+    padding-bottom: 10px;
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 18px;
+}
+
+.producto-card {
+    position: relative;
+    background-color: white;
+    border-radius: 0px;
+    padding:20px;
+    text-align: center;
+}
+
+.fav{
+    background-color: transparent;
+    color:red;
+    border:transparent;
+    position: absolute;
+}
+
+.añadir-fav{
+    position: center;
+    text-align: center;
+    
+}
+
+/* Aqui terminamos con el footer */
+.footer {
+    background-color: rgb(46, 44, 44);
+    color: white;
+    margin-top: 25px;
+    padding-top: 30px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding-bottom: 25px;
+}
+
+.footer-columna {
+    margin-top: 10;
+    font-size: 20;
+    ;
+
+}
+
+.footer-bottom {
+    font-size: 15px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .container-categorias{ flex-direction: column; }
+    .container-productos { width: 100%; }
+    .hero { font-size: 20px; }
+} 

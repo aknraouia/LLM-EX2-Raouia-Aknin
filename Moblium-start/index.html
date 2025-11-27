@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobilium</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Aqui tenemos la cinta del principio -->
+    <div class="top-cinta">
+        <h1>Black Friday 50%</h1>
+    </div>
+
+    <!-- Aqui empezamos con la barra de busqueda y los menus de la pag -->
+    <header>
+        <div class="logo">MOBLIUM</div>
+        <div class="container-center">
+            <div class="container-search">
+                <i class="fas fa-search"></i>
+                <input type="text" id="input-search" placeholder="Buscar productos..." />
+            </div>
+        </div>
+        <nav>
+            <ul class="menu">
+                <a href="">HOME</a>
+                <li class="dropdown">Productos <i class="fa fa-angle-down"></i>
+                    <ul class="dropdown-menu">
+                        <li>Lámparas y Luces</li>
+                        <li>Estanterias y Librerías</li>
+                        <li>Mesas y Escritorios</li>
+                        <li>Sillas y sofás</li>
+                    </ul>
+                </li>
+                <a href="">Habitaciones</a>
+                <a href="">Ofertas</a>
+                <a href="">Servicios</a>
+
+                <li class="cart"><i class="fa-solid fa-person"></i></li>
+                <li class="cart"><i class="fa fa-shopping-cart"></i> </li>
+            </ul>
+        </nav>
+    </header>
+<!-- texto principal de la pagina -->
+    <div class="hero">
+        <h1>Diseña tu Hogar, Empieza Hoy!</h1>
+        <p> Descubre soluciones funcionales y con estilo para cada rincón de tu casa</p>
+        <button class="button">Ver novedades</button>
+    </div>
+<!-- Aqui tenemos las distintas categorias con sus respectivas imagenes -->
+    <main>
+        <section class="container-categorias">
+            <h2>Explora por Categorias</h2>
+            <section id="grid-galery">
+                <article class="muebles">
+                    <img src="img/salones.jpg" alt="Salones">
+                    <h3>Salones</h3>
+                </article>
+                <article class="muebles">
+                    <img src="img/dormitorios.jpg" alt="Salones">
+                    <h3>Dormitorios</h3>
+                    <article class="muebles">
+                        <img src="img/cocinas.jpg" alt="Salones">
+                        <h3>Cocinas</h3>
+                    </article>
+                    <article class="muebles">
+                        <img src="img/oficina.jpg" alt="Salones">
+                        <h3>Oficinas</h3>
+                    </article>
+            </section>
+        </section>
+
+<!-- Aqui ya nos encontramos con los productos de la pagina y con sus precios -->
+        <section class="container-productos">
+            <h3>Lo mas vendido</h3>
+
+            <section class="grid-productos">
+                <article class="producto-card">
+                    <button class="fav">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="img/sofa.jpg" alt="sofa" class="producto-imagen">
+                    <h2>Sofa modular comodo</h2>
+                    <p class="precio">399$</p>
+                    <button class="añadir-fav">Añadir a favoritos</button>
+                </article>
+
+                <article class="producto-card">
+                    <button class="fav">
+                        <i class="fa-solid fa-heart"></i>
+                    </button>
+                    <img src="img/estanteria.jpg" alt="sofa" class="producto-imagen">
+                    <h2>estanteria minimalista</h2>
+                    <p class="precio">79$</p>
+                    <button class="añadir-fav">Añadir a favoritos</button>
+                </article>
+
+                <article class="producto-card">
+                    <button class="fav">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="img/lampara.jpg" alt="sofa" class="producto-imagen">
+                    <h2>Lampara moderna</h2>
+                    <p class="precio">45$</p>
+                    <button class="añadir-fav">Añadir a favoritos</button>
+                </article>
+
+                <article class="producto-card">
+                    <button class="fav">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="img/colchon.jpg" alt="sofa" class="producto-imagen">
+                    <h2>Colchon Abelul</h2>
+                    <p class="precio">455$</p>
+                    <button class="añadir-fav">Añadir a favoritos</button>
+                </article>
+
+                <article class="producto-card">
+                    <button class="fav">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="img/mesa-reuniones.jpg" alt="sofa" class="producto-imagen">
+                    <h2>Mesa reuniones</h2>
+                    <p class="precio">530$</p>
+                    <button class="añadir-fav">Añadir a favoritos</button>
+                </article>
+
+                <article class="producto-card">
+                    <button class="fav">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="img/cama.jpg" alt="sofa" class="producto-imagen">
+                    <h2>cama doble</h2>
+                    <p class="precio">300$</p>
+                    <button class="añadir-fav">Añadir a favoritos</button>
+                </article>
+            </section>
+        </section>
+    </main>
+    
+<!-- terminamos el main y todos los productos y enlazamos con el footer  -->
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-columna">
+                <h4>Acerca de</h4>
+                <ul>
+                    <li><a hrfer="#">Nuestra historia</a></li>
+                    <li><a hrfer="#">Sostenibilidad</a></li>
+                    <li><a hrfer="#">Trabaj con nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h4>Acerca de</h4>
+                <ul>
+                    <li><a hrfer="#">Contacto</a></li>
+                    <li><a hrfer="#">Preguntas frecuentes</a></li>
+                    <li><a hrfer="#">Devoluciones</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h4>Siguenos</h4>
+                <p> Siguenos en redes sociales para inspirarte</p>
+                <div class="emojis"></div>
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 Moblium · Todos los derechos reservados.
+        </div>
+
+    </footer>
+</body>
+
+</html>
